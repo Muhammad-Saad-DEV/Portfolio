@@ -2,7 +2,7 @@
 
 export const site = {
   name: "Muhammad Saad",
-  url: "https://muhammad-saad-blond.vercel.app", // TODO: change to your own domain once you buy one
+  url: "https://muhammad-saad-web.vercel.app", // TODO: change to your own domain once you buy one
   location: "Islamabad, Pakistan",
   copyrightYear: 2026, // update each January
   email: "muhammad.saad4276@gmail.com",
