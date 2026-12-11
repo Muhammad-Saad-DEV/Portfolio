@@ -20,9 +20,9 @@ export const site = {
 
 export const hero = {
   greeting: "Hi, I am",
-  headline: "Websites that bring small businesses more bookings",
+  headline: "Full-Stack Engineer",
   intro:
-    "Full-stack engineer from Islamabad. I've built a multi-role car marketplace and a real-time doctor–patient platform. Now I build fast websites, plus the booking, lead and automation systems behind them.",
+    "Based in Islamabad. I've built a multi-role car marketplace and a real-time doctor–patient platform. Now I build fast websites, plus the booking, lead and automation systems behind them.",
   badges: [
     { strong: "30s → 5s", text: "query time" },
     { strong: "Next.js · Node · AWS", text: "" },
