@@ -88,6 +88,10 @@ export const projects: Project[] = [
     summary:
       "A communication platform connecting doctors and patients. Real-time messaging, Zoom video sessions and scheduling, and data pipelines for session reporting.",
     tags: ["Node.js", "React", "Next.js", "WebSockets", "Zoom API", "AWS"],
+    href: "https://minwallamodel.com",
+    linkLabel: "Visit minwallamodel.com →",
+    image: "/images/projects/minwalamodel.png",
+    imagePosition: "left 35%",
     visual: "chat",
   },
   {
