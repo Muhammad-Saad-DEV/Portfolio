@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Muhammad Saad · Portfolio
 
-## Getting Started
+Personal portfolio and service site: fast websites, booking systems and automations for small businesses.
 
-First, run the development server:
+**Stack:** Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS 4 · static export-friendly (every route is prerendered).
+
+Design based on ["Personal website | Portfolio" by Mahmood Fazile](https://www.figma.com/community/file/1351551318943737601/personal-website-portfolio) (CC BY 4.0), recoloured to match the MS logo.
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+On this Windows machine the build needs telemetry off (`NEXT_TELEMETRY_DISABLED=1`), because Next.js can't write its config file otherwise.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where things are
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| What | File |
+|---|---|
+| **All text, links, projects, prices** | `src/data/site.ts` (edit this, not the components) |
+| Page sections | `src/components/Sections.tsx` |
+| Placeholder project "screenshots" | `src/components/Visuals.tsx` |
+| Logo (vector MS mark) | `src/components/Logo.tsx`, favicon in `src/app/icon.svg` |
+| Colours, layout, responsive rules | `src/app/globals.css` (`--accent` is the logo blue) |
+| SEO: title, description, Person schema | `src/app/layout.tsx` |
+| Link-preview image (LinkedIn/WhatsApp) | `src/app/opengraph-image.tsx` |
+| Sitemap / robots | `src/app/sitemap.ts`, `src/app/robots.ts` |
+| Photo | `public/images/muhammad-saad.webp` |
 
-## Learn More
+## Before going live (TODO)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Buy the domain, then set `site.url` in `src/data/site.ts`
+- [ ] Create a Cal.com/Calendly link and set `site.bookingUrl` (it's a mailto link for now)
+- [ ] Add a public CV **without your phone number** at `public/Muhammad-Saad-CV.pdf` and set `site.cvUrl` (the "Download CV" button appears automatically)
+- [ ] Replace placeholder visuals with real screenshots (check what HERN/Techtronix allow for CarBee and MinWalaModel)
+- [ ] Build the two demo sites, then add their `href` in `demoSites`
+- [ ] Deploy to Vercel, connect the domain, submit the sitemap in Google Search Console
+- [ ] Run Lighthouse on mobile and fix anything under 90
