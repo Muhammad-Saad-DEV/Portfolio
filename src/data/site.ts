@@ -13,7 +13,7 @@ export const site = {
   github: "https://github.com/Muhammad-Saad-DEV",
   linkedin: "https://linkedin.com/in/developer-muhammad-saad",
   availability: "Taking on 2 new projects · January 2027",
-  title: "Muhammad Saad · Full-Stack Engineer", // the text in the browser tab
+  title: "Muhammad Saad · Full-Stack Engineer & Web Developer", // the text in the browser tab
   description:
     "Full-stack engineer in Islamabad building fast websites for small businesses, plus the booking, lead and automation systems behind them.",
 };
